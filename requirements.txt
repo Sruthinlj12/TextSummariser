@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────────
+#  RAG PDF Text Summarizer – Python Dependencies
+# ─────────────────────────────────────────────────────────────
+
+# PDF text extraction
+pdfplumber>=0.10.0
+
+# Natural Language Processing
+nltk>=3.8.1
+spacy>=3.7.0
+
+# Machine Learning / TF-IDF
+scikit-learn>=1.4.0
+
+# OpenAI ChatGPT API
+openai>=1.0.0
+
+# ROUGE evaluation metrics
+rouge-score>=0.1.2
+
+# Utility
+numpy>=1.26.0
